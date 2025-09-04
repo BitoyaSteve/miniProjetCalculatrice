@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/calculatriceProjet.iml" filepath="$PROJECT_DIR$/calculatriceProjet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/miniProjetCalculatrice.iml" filepath="$PROJECT_DIR$/miniProjetCalculatrice.iml" />
     </modules>
   </component>
 </project>
